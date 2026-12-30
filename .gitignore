@@ -1,0 +1,12 @@
+# credenciais
+keys/
+*.json
+
+# dados (baixar no GroupLens)
+data_release/
+__MACOSX/
+
+# material de estudo local
+Material/
+resumo_projeto_engenharia_dados_netflix.pdf
+~$*
